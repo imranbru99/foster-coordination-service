@@ -249,5 +249,7 @@ Staff: placement and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
